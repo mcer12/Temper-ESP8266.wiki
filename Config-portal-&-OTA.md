@@ -1,7 +1,7 @@
 Config portal will start automatically at first run. 
 
 ## Starting Config portal manually
-1) Connect microUSB power
+1) Connect microUSB power or pull GPIO12 to GND (either of those will enable Config AP)
 2) Push the reset button
 
 ## OTA Firmware update
