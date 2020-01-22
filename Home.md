@@ -1,1 +1,1 @@
-Welcome to the Temper-ESP8266 wiki!
+Welcome to the Temper-ESP8266 wiki! Check out sections on the right for a quick how-tos.
