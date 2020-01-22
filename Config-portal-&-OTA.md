@@ -10,3 +10,5 @@ Config portal will start automatically at first run.
 3) Upload the binary.  
 
 **NOTE:** To generate binary in Arduino IDE, select Sketch -> Export compiled binary. The binary will be saved to the projects directory.
+
+![alt text](https://github.com/mcer12/Temper-ESP8266/raw/master/Images/webconfig.png)
