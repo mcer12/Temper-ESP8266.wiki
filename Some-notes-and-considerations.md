@@ -8,4 +8,4 @@
 (Discussion about this here: https://www.reddit.com/r/esp8266/comments/erbmcm/distinguish_deep_sleep_wake_up_by_timer_vs_a/)
 - use E-ink instead of led grid as a display (expensive but perfect for this purpose as it's always-on)
 - Although testing proved current setup to be perfectly stable, ESP is pushing the 3.3V regulator to it's limit during bootup. If you're making custom PCB I suggest to add 470uF tantalum capacitor on 3.3V rail close to ESP.
-- Add an option in Config portal for temperature / humidity offset. SHT30s that I use proved to be within spec temperature-wise (+-0.2°C) but humidity was 7% off on one of the sensors. Simple offset value should be a good fix for that.
+- Add an option in Config portal for temperature / humidity offset. SHT30s that I use proved to be within spec temperature-wise (+-0.2°C) but difference between lowest and highest measured value was 7%. Simple offset value should be a good fix for that.
