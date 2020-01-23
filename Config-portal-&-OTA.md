@@ -4,6 +4,9 @@ Config portal will start automatically at first run.
 1) Connect microUSB power or pull GPIO12 to GND (either of those will enable Config AP)
 2) Push the reset button
 
+## Exit Config portal
+Push reset button or click Save in Config portal.
+
 ## OTA Firmware update
 1) Start config access point and connect to it from pc or phone
 2) Head over to http://10.10.10.1/update
