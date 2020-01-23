@@ -1,6 +1,6 @@
 ## Charging
 - Charging is set to around 130mA for slow and healthy charging. For faster charging you can replace R6 (10Kohm) with a different value. Check TP4054 datasheet for more details.
-- TP4054 gets warm when charging and does negatively affect temperature measurement(~+5°C), I recommend to disable temperature measurement while charging(there is option for that in Config portal).
+- TP4054 gets warm when charging and does negatively affect temperature measurement(~+5°C), I recommend to disable temperature measurement while charging(there is an option for that in Config portal).
 
 ## Improvement ideas
 - connect CHRG pin of TP4054 to GPIO12 to check if charging is finished
