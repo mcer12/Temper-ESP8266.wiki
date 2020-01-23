@@ -7,4 +7,4 @@
 - connect reset button to EN pin instead of reset. This would allow to distinguish between timed wakeup and hard reset. With current design, this is solved by comparing NTP time  
 (Discussion about this here: https://www.reddit.com/r/esp8266/comments/erbmcm/distinguish_deep_sleep_wake_up_by_timer_vs_a/)
 - use E-ink instead of led grid as a display (expensive but perfect for this purpose as it's always-on)
-- Although testing proved current setup to be perfectly stable, it's pushing the regulator to it's limit during bootup. If you're making custom PCB I suggest to add 470uF tantalum capacitor on 3.3V rail close to ESP.
+- Although testing proved current setup to be perfectly stable, ESP is pushing the 3.3V regulator to it's limit during bootup. If you're making custom PCB I suggest to add 470uF tantalum capacitor on 3.3V rail close to ESP.
