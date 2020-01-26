@@ -11,5 +11,6 @@
 - Although testing proved current setup to be perfectly stable, ESP is pushing the 3.3V regulator to it's limit during bootup. If you're making custom PCB I suggest to add 470uF tantalum capacitor on 3.3V rail close to ESP.
 
 # SW Improvement ideas / TODOS
-- Add an option in Config portal for temperature / humidity offset. SHT30s that I use proved to be within spec temperature-wise (+-0.2°C) but Humidity was considerably worse. Difference between lowest and highest measured Humidity value was 7%. Simple offset value should be a good enough fix for that.
+- Add na option in Config portal to enable 90° display rotation.
+- Add an option for temperature / humidity offset. SHT30s that I use proved to be within spec temperature-wise (+-0.2°C) but Humidity was considerably worse. Difference between lowest and highest measured Humidity value was 7%. Simple offset value should be a good enough fix for that.
 - Add an option to disable NTP sync. When disabled, it would mean it will show temperature on every wakeup regardless of wakeup reason (button or schedule) but also remove the need for internet access and speed up reaction time.
