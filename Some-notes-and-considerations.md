@@ -1,4 +1,4 @@
-Temper is not perfect and some things come up after the release. As I won't be making another version, I put together a list of thoughts and considerations if you decide to make your own.
+Like everything, Temper is not perfect and some things did come up after the release. As I won't be making another version, I put together a list of thoughts and considerations if you decide to make your own.
 
 ## Charging
 - Charging is set to around 130mA for slow and healthy charging. For faster charging you can replace R6 (10Kohm) with a different value. Check TP4054 datasheet for more details.
