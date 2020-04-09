@@ -15,6 +15,7 @@ Like everything, Temper is not perfect and some things did come up after the rel
 Drawback of the current solution is when its close to a scheduled wakeup, pushing a button can be wrongly registered as a scheduled wakeup at first and needs to be pushed twice. This can rarely happen because some tolerance needed to be programmed in as deep sleep timer is very unreliable up to 10% off. If the tolerance fix wasn't there, it would be possible for the device to wake up few seconds/minutes too soon and register as button push.
 - use E-ink instead of led grid as a display (expensive but perfect for this purpose as it's always-on)
 - Although testing proved current setup to be perfectly stable, ESP is pushing the 3.3V regulator to it's limit during bootup. If you're making custom PCB I suggest to add 470uF tantalum capacitor on 3.3V rail to compensate current spikes.
+- 3.0V or even 2.8V regulator instead of 3.3V might significantly lower power consumption in deep sleep.
 
 ## SW Improvement ideas / TODOS
 - Add na option in Config portal to enable 90° display rotation.
