@@ -18,6 +18,7 @@ Drawback of the current solution is when its close to a scheduled wakeup, pushin
 - 3.0V or even 2.8V regulator instead of 3.3V might significantly lower power consumption in deep sleep.
 
 ## SW Improvement ideas / TODOS
+- Immediately after the data is sent via MQTT, shut down wifi (WiFi.forceSleepBegin()). This should drop the current consumption of the ESP from ~70mA to ~20mA during ON time. This won't have much effect in timed wakeup but can considerably extend battery life if you use the display function alot.
 - Add na option in Config portal to enable 90° display rotation.
 - Add an option for temperature / humidity offset. SHT30s that I use proved to be within spec temperature-wise (+-0.2°C) but Humidity was considerably worse. Difference between lowest and highest measured Humidity value was 7%. Simple offset value should be a good enough fix for that.
 - Add an option to disable NTP sync. When disabled, it would mean it will show temperature on every wakeup regardless of wakeup reason (button or schedule) but also remove the need for internet access and speed up reaction time.
